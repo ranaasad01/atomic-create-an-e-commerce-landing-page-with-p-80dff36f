@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "categories": "Categorías",
+    "sale": "Ofertas",
+    "newsletter": "Boletín",
+    "shopNow": "Comprar Ahora"
+  },
+  "hero": {
+    "badge": "Nueva Colección 2025",
+    "title": "Descubre Productos Premium",
+    "subtitle": "Seleccionados para el ojo exigente",
+    "description": "Explora miles de productos cuidadosamente seleccionados en moda, electrónica, hogar y belleza. Calidad en la que puedes confiar, estilo que amarás.",
+    "cta": "Comprar Ahora",
+    "ctaSecondary": "Ver Colecciones"
+  },
+  "products": {
+    "title": "Nuestros Productos",
+    "subtitle": "Seleccionados para ti",
+    "addToCart": "Agregar al Carrito",
+    "addedToCart": "Agregado",
+    "viewAll": "Ver Todos los Productos",
+    "sale": "Oferta",
+    "new": "Nuevo",
+    "featured": "Destacado"
+  },
+  "categories": {
+    "title": "Compra por Categoría",
+    "subtitle": "Encuentra exactamente lo que buscas",
+    "all": "Todos los Productos",
+    "fashion": "Moda",
+    "electronics": "Electrónica",
+    "home": "Hogar y Vida",
+    "beauty": "Belleza"
+  },
+  "newsletter": {
+    "title": "Mantente Informado",
+    "subtitle": "Obtén acceso anticipado a nuevos productos, ofertas exclusivas e inspiración de estilo directamente en tu bandeja de entrada.",
+    "placeholder": "Ingresa tu correo electrónico",
+    "cta": "Suscribirse",
+    "disclaimer": "Sin spam, nunca. Desuscribirse en cualquier momento.",
+    "success": "¡Estás en la lista!"
+  },
+  "footer": {
+    "tagline": "Seleccionado para el ojo exigente.",
+    "rights": "Todos los derechos reservados.",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio"
+  },
+  "trust": {
+    "freeShipping": "Envío Gratis",
+    "freeShippingDesc": "En pedidos mayores a $75",
+    "returns": "Devoluciones Fáciles",
+    "returnsDesc": "Devoluciones sin complicaciones en 30 días",
+    "secure": "Compra Segura",
+    "secureDesc": "Encriptación SSL de 256 bits",
+    "support": "Soporte 24/7",
+    "supportDesc": "Aquí cuando nos necesitas"
+  }
+}

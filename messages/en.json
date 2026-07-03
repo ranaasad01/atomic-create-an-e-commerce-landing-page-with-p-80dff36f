@@ -1,0 +1,61 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "categories": "Categories",
+    "sale": "Sale",
+    "newsletter": "Newsletter",
+    "shopNow": "Shop Now"
+  },
+  "hero": {
+    "badge": "New Collection 2025",
+    "title": "Discover Premium Products",
+    "subtitle": "Curated for the discerning eye",
+    "description": "Explore thousands of handpicked products across fashion, electronics, home goods, and beauty. Quality you can trust, style you will love.",
+    "cta": "Shop Now",
+    "ctaSecondary": "View Collections"
+  },
+  "products": {
+    "title": "Our Products",
+    "subtitle": "Handpicked for you",
+    "addToCart": "Add to Cart",
+    "addedToCart": "Added",
+    "viewAll": "View All Products",
+    "sale": "Sale",
+    "new": "New",
+    "featured": "Featured"
+  },
+  "categories": {
+    "title": "Shop by Category",
+    "subtitle": "Find exactly what you are looking for",
+    "all": "All Products",
+    "fashion": "Fashion",
+    "electronics": "Electronics",
+    "home": "Home & Living",
+    "beauty": "Beauty"
+  },
+  "newsletter": {
+    "title": "Stay in the Loop",
+    "subtitle": "Get early access to new arrivals, exclusive deals, and style inspiration delivered straight to your inbox.",
+    "placeholder": "Enter your email address",
+    "cta": "Subscribe",
+    "disclaimer": "No spam, ever. Unsubscribe at any time.",
+    "success": "You are on the list!"
+  },
+  "footer": {
+    "tagline": "Curated for the discerning eye.",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  },
+  "trust": {
+    "freeShipping": "Free Shipping",
+    "freeShippingDesc": "On orders over $75",
+    "returns": "Easy Returns",
+    "returnsDesc": "30-day hassle-free returns",
+    "secure": "Secure Checkout",
+    "secureDesc": "256-bit SSL encryption",
+    "support": "24/7 Support",
+    "supportDesc": "Here when you need us"
+  }
+}
